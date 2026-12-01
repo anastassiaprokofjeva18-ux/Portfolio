@@ -1,0 +1,44 @@
+body {
+    background-color: #f8f9fa;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container {
+    max-width: 1200px;
+}
+
+.custom-navbar {
+    background-color: #163d69;
+}
+
+.custom-navbar .navbar-brand,
+.custom-navbar .nav-link {
+    color: white;
+    font-weight: 500;
+}
+
+.custom-navbar .nav-link {
+    margin-left: 15px;
+}
+.custom-navbar .nav-link:hover {
+    background-color: #24558f;
+    border-radius: 5px;
+}
+
+h1 {
+    color: #163d69;
+}
+.profiilikuva {
+    width: 170px;
+    height: 17s0px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #163d69;
+}
+
+.card {
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
